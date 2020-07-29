@@ -1,0 +1,132 @@
+## INTRODUCTION:
+
+***
+
+## OBJECTIVE:
+
+***
+
+## METHODS:
+* CNN model: Convolutional neural network is a class of deep neural networks, most generally applied for evaluating visual imagery.
+* LSTM model: LSTM model is a type of recurrent neural network that attains state-of-the-art fallouts on challenging prediction issues.
+
+
+***
+
+## WORK FLOW:
+
+### Question 1: Implement text classification on the review’s sentiment dataset using CNN model.
+* Import all the necessary libraries.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/1%20lib%20import.PNG)
+
+* Read train and test files.
+* Print the content in train and test files.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/2%20read%20file.PNG)
+
+* Drop multiple columns in pandas dataframe.
+* Specify maximum number of features needed to be considered.
+* Initialize tokenizer for train data, where it obtains top maximum number of features and filters remaining.
+* Repeat the same procedure of test data.
+* Specify label encoder.
+* Fit the model.
+* Split the data to train and test and print the content.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/3%20encode.PNG)
+
+**a. Include Embedding layer in the design of your models and report if that leads to a better performance.**
+* Import embedding from keras layers.
+* Add embedding hidden layer.
+* Fit the data and compile the model.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/4%20embedding.PNG)
+
+** b. Plot loss of the model and report if you see any overfitting problem**
+* Calculate accuracy and print accuracy value.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/5%20accuracy.PNG)
+
+* Plot loss and accuracy.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/6%20plots%20code.PNG)
+
+* PLOTS:
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/7%20plots%20output.PNG)
+
+* **Inference:** From above procedure, we can draw that loss has increased and hence it is a overfitting model.
+
+**c. What techniques you can apply to fix overfitting model.**
+* Adding hidden embedding layers reduces this overfitting problem.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/8%20embedding.PNG)
+
+### Question 2:
+
+### Question 3:
+* Install scikit-image and opencv-python.
+* Import all the necessary libraries.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/1%20lib%20import.PNG)
+
+
+### Question 4: The  purpose  of  this  question  is  to  learn  about  text  generation.  Use New  York  Times Comments and Headlinesto train a text generation language model which can be used to generate News Headlines.
+* Import all the necessary libraries.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%204/1%20lib%20import.PNG)
+
+* Read the files.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%204/2%20read%20files.PNG)
+
+* Obtain train and test data.
+* Normalize the text data.
+* Print ten headlines.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%204/3%20text%20headline.PNG)
+
+* Initialize tokenizer.
+* Input sequences will be created using the list of tokens.
+* Obtain sequence of tokens and print ten of them.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%204/4%20tokenization.PNG)
+
+* Will be creating predictors and labels.
+* Padding the sequences and obtaining the predictors and targets.
+* Create a model with input sequence length as one less than maximum sequence length.
+* Initialize LSTM model.
+* As we have multiple classes initialize softmax activation layer.
+* Then obtain model summary.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%204/5%20create%20model.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%204/6%20model%20summary.PNG)
+
+* Now fit the model on training data.
+* Return the history object which hold the values of loss and accuracy metrics values.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%204/7%20fit%20model.PNG)
+
+* Create a model and train the model which can generate sequence of next words.
+* Consider this model and predict the token list.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%204/8%20generate%20text.PNG)
+
+### Question 5:
+
+***
+
+## DATASETS:
+
+***
+
+## PARAMETERS:
+
+***
+
+## EVALUATION AND DISCUSSION:
+
+***
+
+## CONCLUSION:
