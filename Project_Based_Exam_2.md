@@ -42,7 +42,7 @@
 
 ![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/4%20embedding.PNG)
 
-** b. Plot loss of the model and report if you see any overfitting problem**
+**b. Plot loss of the model and report if you see any overfitting problem**
 * Calculate accuracy and print accuracy value.
 
 ![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/5%20accuracy.PNG)
@@ -65,11 +65,79 @@
 ### Question 2:
 
 ### Question 3:
+
+**a.Report your classification result with and without doing scaling**
+
 * Install scikit-image and opencv-python.
 * Import all the necessary libraries.
 
 ![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/1%20lib%20import.PNG)
 
+* Now read train and the test files.
+* From labels.txt, add the label names to the column.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/2%20labels.PNG)
+
+* Print the content in 'common name' column to check.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/3%20label%20common%20name.PNG)
+
+* Now Print the images with the different labels.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/4%20image.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/5%20image%20output.PNG)
+
+* Import tqdm and then append all the foldernames to read the image data and store in array.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/6%20combine%20data.PNG)
+
+* Using hot encoder, convert categorical columns  to numerical columns.
+* Intialise the sequential model.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/7%20add%20model.PNG)
+
+* Complie the model and get the summary.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/8%20compile.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/9%20compile%20output.PNG)
+
+* Plot the history object and predict the accuracy and loss.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/10%20fit.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/11%20accuracy.PNG)
+
+* Now plot the loss and accuracy.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/12%20plot%20code.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/13%20plots.PNG)
+
+* Fit it to the standard scaler and then intialize the model.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/14%20scaling.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/15%20compile%20model.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/16%20compile%20output.PNG)
+
+* plot the history object and predict the loss and accuracy.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/17%20fit.PNG)
+
+* Plot the loss and accuracy.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/18%20plots%20code.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/19%20plots.PNG)
+
+**b.Save the model and then predict on one of the test data. Report the prediction and check if it has been predicted correctly or not**
+
+* Now save the model and print the actual and predicted values for images.)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%203/20%20predictions.PNG)
 
 ### Question 4: The  purpose  of  this  question  is  to  learn  about  text  generation.  Use New  York  Times Comments and Headlinesto train a text generation language model which can be used to generate News Headlines.
 * Import all the necessary libraries.
