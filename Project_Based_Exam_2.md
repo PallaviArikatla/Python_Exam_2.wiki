@@ -333,3 +333,7 @@ iii.	Using Auto-Encoder loss decreased and accuracy increased, meanwhile using P
 
 ## CONCLUSION: 
 This project helped us in learning and implementing Deep Learning and machine learning concepts. Implemented and analyzed CNN, LSTM, Text classification, Text generation and other ML algorithms.
+
+***
+
+**Video reference:** https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c02dc38a-13bb-40e8-a850-ac08003f9927
