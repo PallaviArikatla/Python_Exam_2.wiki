@@ -277,6 +277,8 @@ Using CNN with autoencoder the loss percentage is less and accuracy is more and 
 
 ## DATASETS:
 
+https://drive.google.com/drive/folders/15fBFVfb5RSLEN1kqy4e8j9WiHx99Uyqx?usp=sharing
+
 ***
 
 ## PARAMETERS:
