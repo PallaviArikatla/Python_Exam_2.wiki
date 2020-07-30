@@ -64,6 +64,38 @@
 
 ### Question 2:
 
+**Implement text classification on the 20news_group datasetusing LSTM model**
+
+**a. Include Embedding layer in the design of your models and report if that leads to a better performance**
+
+* Import the necessary libraries.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%202/1.import.PNG)
+
+* Then downloaded the 20 newgroups dataset and then load that into dataframe.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%202/2.PNG)
+
+* Apply the tokenizer to the dataset.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%202/3.tokenization.PNG)
+
+* Apply labelencoder to convert categorical data into numeric features.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%202/4.labelencoder.PNG)
+
+* Intialize the LSTM model and add the embedding layer.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%202/5.model.PNG)
+
+* Plot the history object and predict the loss and accuracy.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%202/5.history.PNG)
+
+**b. Plot loss of the model and report if you see any overfitting problem**
+
+* Plot the loss and accuracy
+
 ### Question 3:
 
 **a.Report your classification result with and without doing scaling**
@@ -190,6 +222,7 @@
 
 ![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/1%201%20import%20and%20train%20test.PNG)
 
+* Intialize the CNN with autoencoder.
 * Add the encoding layer with padding same.
 * Also add the decoding layer with activation sigmoid.
 
@@ -222,7 +255,7 @@
 
 ![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%205%20PCA%20resshape.PNG)
 
-* Intialize the sequential model with the convoultional layers.
+* Intialize the sequential model with the Convolutinal layers.
 
 ![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%206%20sequentail%20model.PNG)
 
@@ -231,7 +264,9 @@
 
 ![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%207%20accuracy.PNG)
 
+**b.Compare the result of both approach**
 
+Using CNN with autoencoder the loss percentage is less and accuracy is more and with PCA the loss percentage is increased.
 
 ## DATASETS:
 
