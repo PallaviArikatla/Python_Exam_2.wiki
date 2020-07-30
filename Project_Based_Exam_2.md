@@ -183,7 +183,55 @@
 
 ### Question 5:
 
-***
+**Apply  Autoencoder  on  theCifar_10datasetand  then  pass  the  result  of  Autoencoder  to CNN or LSTM or three layers model to classify data**
+
+* First import all the necessary libraries.
+* Normalise train and test data and then reshape.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/1%201%20import%20and%20train%20test.PNG)
+
+* Add the encoding layer with padding same.
+* Also add the decoding layer with activation sigmoid.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/1%202%20encode%20decode.PNG)
+
+* Now compile the autoencoder and print the summary.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/1%203%20auto%20encoder.PNG)
+
+* Plot the history object and then predict the loss and accuracy.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/1%204%20history.PNG)
+
+**a) Repeat the same thing with PCA (apply PCA on the dataset and then pass the result to CNN or LSTM or three layers model)**
+
+* Import the necessary libraries.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%201%20lib%20import.PNG)
+
+* Read the train and the test data.
+* Reshape the train and the test data into two dimensional to fit into PCA.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%202%20train%20test%20shape.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%203%20flat%20shape.PNG)
+
+* Now import PCA and then fit x_train_flat and x_test_flat into PCA
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%204%20PCA%20fit.PNG)
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%205%20PCA%20resshape.PNG)
+
+* Intialize the sequential model with the convoultional layers.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%206%20sequentail%20model.PNG)
+
+* Compile the model
+* Plot the history object and then predict the loss and accuracy.
+
+![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%205/2%207%20accuracy.PNG)
+
+
 
 ## DATASETS:
 
