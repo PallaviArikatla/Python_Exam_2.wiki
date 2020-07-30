@@ -281,6 +281,7 @@ Using CNN with autoencoder the loss percentage is less and accuracy is more and 
 
 ## PARAMETERS:
 Target columns supposed in each question are our considered parameters.
+
 **Question 1**: 
 * Column ‘Phrase’ is considered parameter.
 * Loss and Accuracy is also considered as a model parameter.
