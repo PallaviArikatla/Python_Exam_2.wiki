@@ -1,14 +1,21 @@
-## INTRODUCTION:
+## INTRODUCTION: 
+Main moto of this project is to implement Deep Learning and machine learning algorithms learnt in Python and Deep Learning class so far. Different algorithms used to in this project are CNN, LSTM, PCA, Text classification, Text generation and other Machine learning algorithms.
 
 ***
 
 ## OBJECTIVE:
+To implement different algorithms and models learnt in Python Deep Learning so far. And to apply different Machine Learning algorithms for obtaining efficient results.
 
 ***
 
 ## METHODS:
 * CNN model: Convolutional neural network is a class of deep neural networks, most generally applied for evaluating visual imagery.
 * LSTM model: LSTM model is a type of recurrent neural network that attains state-of-the-art fallouts on challenging prediction issues.
+* Image classification.
+* Text classification with CNN.
+* Text generation with CNN.
+* Auto-encoder with CNN.
+* PCA.
 
 
 ***
@@ -58,7 +65,7 @@
 * **Inference:** From above procedure, we can draw that loss has increased and hence it is a overfitting model.
 
 **c. What techniques you can apply to fix overfitting model.**
-* Adding hidden embedding layers reduces this overfitting problem.
+* Adding hidden embedding layers and learning rate reduced this overfitting problem.
 
 ![](https://github.com/PallaviArikatla/Python_Exam_2/blob/master/Documentation/Question%201/8%20embedding.PNG)
 
@@ -273,11 +280,55 @@ Using CNN with autoencoder the loss percentage is less and accuracy is more and 
 ***
 
 ## PARAMETERS:
+Target columns supposed in each question are our considered parameters.
+**Question 1**: 
+* Column ‘Phrase’ is considered parameter.
+* Loss and Accuracy is also considered as a model parameter.
+
+**Question 2**: 
+* Loss and Accuracy is also considered as a model parameter.
+
+**Question 3**: 
+* Column ‘Label’ is considered parameter.
+* Loss and Accuracy is also considered as a model parameter.
+
+**Question 4**: 
+* ‘Headlines’ is our considered parameter.
+
+**Question 5**: 
+* Loss and Accuracy is also considered as a model parameter.
+
 
 ***
 
 ## EVALUATION AND DISCUSSION:
+**Question 1: **
+i.	Applied CNN algorithm and text image classification for implementation.
+ii.	Obtained accuracy for this model is 64.68%.
+iii.	After evaluating the model, we can infer that it has an overfitting problem. To resolve this issue, add hidden embedded layers with which metrics value got raised. Final accuracy obtained is 86.37%.
+
+**Question 2:**
+i.	Applied Text classification using LSTM model for implementation.
+ii.	Include embedding layers.
+iii.	Model is overfitted and loss has been increased.
+
+**Question 3:**
+i.	Applied image classification with CNN algorithm.
+ii.	With scaling loss increased and accuracy decreased.
+iii.	Without scaling loss decreased and accuracy increased.
+
+**Question 4:**
+i.	Applied LSTM model and Text generation for implementation.
+ii.	Used tokenizer to generate input text data sequence.
+iii.	Initialized softmax activation layer as we have multiclass function.
+
+**Question 5:**
+i.	Applied CNN algorithm and Auto-encoder in the implementation part.
+ii.	Applied Principal Component Analysis.
+iii.	Using Auto-Encoder loss decreased and accuracy increased, meanwhile using PCA made difference in metrics values, loss has increased comparatively.
+
 
 ***
 
-## CONCLUSION:
+## CONCLUSION: 
+This project helped us in learning and implementing Deep Learning and machine learning concepts. Implemented and analyzed CNN, LSTM, Text classification, Text generation and other ML algorithms.
